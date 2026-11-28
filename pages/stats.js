@@ -127,7 +127,12 @@ projects.append(
                 text: "GitHub",
                 url: "https://github.com/sergezaugg/pure_noise_dashb/",
                 external: true
-            }
+            },
+            {
+                text: "Docker Images",
+                url: "https://hub.docker.com/r/sergezaugg/pure-noise",
+                external: true
+            },
         ],
         "../pics/screenshot_purenoise.png"
     )
