@@ -2,7 +2,7 @@
 
 A lightweight, multi-page portfolio website built with HTML, CSS, JS.
 
-## Project Structure
+## Project Structure .
 
 ```text
 ├── index.html  # app entry
