@@ -47,7 +47,28 @@ projects.append(
     ),
 
     createProject(
-        "Swiss Infectious Disease Explorer",
+        "Swiss Infectious Disease Explorer (Altair - Dark/Light)",
+        `
+        Explore detections of multiple disease using data from FOPH.
+        `,
+        [
+            {
+                text: "Live Streamlit App",
+                url: "https://swiss-inf-dis-explorer.streamlit.app/",
+                external: true
+            },
+            {
+                text: "GitHub",
+                url: "https://github.com/sergezaugg/13_inf_dis_ch_alt",
+                external: true
+            }
+        ],
+        "../pics/screenshot_swi_epi_alt.png"
+    ),
+
+
+       createProject(
+        "Swiss Infectious Disease Explorer (Plotly - Dark) ",
         `
         Explore detections of multiple disease using data from FOPH.
         `,
