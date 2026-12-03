@@ -27,6 +27,26 @@ projects.append(
     ),
 
     createProject(
+        "Global Influenza Explorer",
+        `
+        Explore global Influenza detections using data from WHO FluNet.
+        `,
+        [
+            {
+                text: "Live Streamlit App",
+                url: "https://flunet-explorer.streamlit.app/",
+                external: true
+            },
+            {
+                text: "GitHub",
+                url: "https://github.com/sergezaugg/10_flunet_dashboard",
+                external: true
+            }
+        ],
+        "../pics/screenshot_glo_inf_expl.png"
+    ),
+
+    createProject(
         "Swiss Influenza Monitor",
         `
         Explore Swiss Influenza detections using data from FOPH.
@@ -67,7 +87,7 @@ projects.append(
     ),
 
 
-       createProject(
+    createProject(
         "Swiss Infectious Disease Explorer (Plotly - Dark) ",
         `
         Explore detections of multiple disease using data from FOPH.
