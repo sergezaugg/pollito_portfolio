@@ -43,7 +43,7 @@ projects.append(
                 external: true
             }
         ],
-        "../pics/screenshot_glo_inf_expl.png"
+        "../pics/screenshot_glo_inf_monitor.png"
     ),
 
     createProject(
