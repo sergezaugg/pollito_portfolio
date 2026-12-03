@@ -27,19 +27,19 @@ projects.append(
     ),
 
     createProject(
-        "Global Influenza Explorer",
+        "Global Influenza Monitor",
         `
-        Explore global Influenza detections using data from WHO FluNet.
+        Visualize global Influenza detections using WHO FluNet data.
         `,
         [
             {
                 text: "Live Streamlit App",
-                url: "https://flunet-explorer.streamlit.app/",
+                url: "https://flunet-monitor.streamlit.app/",
                 external: true
             },
             {
                 text: "GitHub",
-                url: "https://github.com/sergezaugg/10_flunet_dashboard",
+                url: "https://github.com/sergezaugg/10_flunet_minidash",
                 external: true
             }
         ],
