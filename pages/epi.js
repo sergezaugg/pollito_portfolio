@@ -88,16 +88,11 @@ projects.append(
 
 
     createProject(
-        "Swiss Infectious Disease Explorer (Plotly - Dark) ",
+        "Swiss Infectious Disease Explorer (Old Version - End of Life) ",
         `
         Explore detections of multiple disease using data from FOPH.
         `,
         [
-            {
-                text: "Live Streamlit App",
-                url: "https://swiss-infectious-disease-explorer.streamlit.app/",
-                external: true
-            },
             {
                 text: "GitHub",
                 url: "https://github.com/sergezaugg/12_infectious_desease_ch/",
