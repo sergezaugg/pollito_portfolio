@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="icon" type="image/png" href="../pics/z_logo_blue_mini.png">
+    <link rel="stylesheet" href="../css/styles_main.css">
+
+    <!-- JavaScript dependencies -->
+    <script src="../js/components.js" defer></script>
+    <script src="../pages/multicont.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <div class="nav-title">
+                <img src="../pics/z_logo_blue_mini.png" alt="Logo">
+                Serge Zaugg • Insights
+            </div>
+            <a href="about.html">Profile</a>
+            <a href="stats.html">Modeling Apps</a>
+            <a href="epi.html">Data Apps</a>
+            <a href="multicont.html" class="active" aria-current="page">Multi-apps</a>
+            <a href="more.html">Research</a>
+            <a href="certificates.html">Certificates</a>
+        </nav>
+    </header>
+
+    <main>
+        <h3>FluNet Deployment Ecosystem</h3>
+
+     
+        <div class="top-text">
+            <p>
+                A multi-component application designed to deliver live data
+                through multiple frontends while ensuring consistency across all displayed values.
+            </p>
+
+            <img src="../pics/screenshot_appl_stats.png" alt="Three-container Docker application architecture"
+                class="architecture-img">
+        </div>
+
+
+        <hr>
+
+        <!-- Container for dynamically generated project entries -->
+        <ul id="projects-container" class="project-list"></ul>
+
+    </main>
+</body>
+
+</html>

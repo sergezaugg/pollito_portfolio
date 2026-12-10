@@ -4,6 +4,7 @@
 
 const projects = document.getElementById("projects-container");
 
+
 projects.append(
 
     // Applied Stats Playground
@@ -138,3 +139,5 @@ projects.append(
     )
 
 );
+
+

@@ -3,13 +3,15 @@
 // --------------------------------
 
 const projects = document.getElementById("projects-container");
+const endoflife = document.getElementById("endoflife-container");
+
 
 projects.append(
 
     createProject(
         "Global Influenza Explorer",
         `
-        Explore global Influenza detections using data from WHO FluNet.
+        Exploration and detailed analyses of global Influenza detections.
         `,
         [
             {
@@ -29,7 +31,7 @@ projects.append(
     createProject(
         "Global Influenza Monitor",
         `
-        Visualize global Influenza detections using WHO FluNet data.
+        Quick visualization one-page-app of global Influenza detections.
         `,
         [
             {
@@ -86,6 +88,10 @@ projects.append(
         "../pics/screenshot_swi_epi_alt.png"
     ),
 
+);
+
+
+endoflife.append(
 
     createProject(
         "Swiss Infectious Disease Explorer (Old Version - End of Life) ",
@@ -103,6 +109,4 @@ projects.append(
     ),
 
 );
-
-
 
