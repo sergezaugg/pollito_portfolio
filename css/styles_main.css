@@ -31,13 +31,12 @@
 }
 
 
-
 .architecture-img {
     display: block;
-    width: 100%;
+    width: 80%;
     max-width: 900px;
     height: auto;
-    margin: 25px auto 0;
+    margin: 25px 0 0 0;
     border-radius: 8px;
 }
 

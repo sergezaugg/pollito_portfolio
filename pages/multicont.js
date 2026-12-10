@@ -8,7 +8,7 @@ const projects = document.getElementById("projects-container");
 projects.append(
 
     createProject(
-        "FluNet Preprocessing",
+        "Preproc Package",
         `
         Data download and preparation functionality in a reusable Python package.
         `,
@@ -19,13 +19,13 @@ projects.append(
                 external: true
             },
         ],
-        "../pics/screenshot_appl_stats.png"
+        "../pics/Python-logo.png"
     ),
 
     createProject(
-        "FluNet Data Service",
+        "Data Service",
         `
-        Dedicated Docker container to periodically download and prepare the data.
+        Docker container (using Preproc Package) to periodically download and prepare data.
         `,
         [
             {
@@ -42,7 +42,7 @@ projects.append(
 
 
         ],
-        "../pics/screenshot_appl_stats.png"
+        "../pics/Docker-logo.png"
     ),
 
     createProject(
@@ -64,7 +64,7 @@ projects.append(
             },
 
         ],
-        "../pics/screenshot_appl_stats.png"
+        "../pics/screenshot_glo_inf_monitor.png"
     ),
 
     createProject(
@@ -86,7 +86,7 @@ projects.append(
             },
 
         ],
-        "../pics/screenshot_appl_stats.png"
+        "../pics/screenshot_glo_inf_expl.png"
     ),
 
 
