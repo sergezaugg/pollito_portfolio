@@ -36,7 +36,7 @@ projects.append(
                 external: true
             },
         ],
-        "../pics/Python-logo.png"
+        "../pics/Python-logo-2.png"
     ),
 
     createProject(
@@ -59,7 +59,7 @@ projects.append(
 
 
         ],
-        "../pics/Docker-logo.png"
+        "../pics/Docker-logo-2.png"
     ),
 
     createProject(
