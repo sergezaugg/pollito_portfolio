@@ -8,6 +8,23 @@ const projects = document.getElementById("projects-container");
 projects.append(
 
     createProject(
+        "Deployment Management Repository",
+        `
+        Tracking of Docker Compose and Kubernetes manifests
+        `,
+        [
+            {
+                text: "GitHub",
+                url: "https://github.com/sergezaugg/10_flunet_deployment",
+                external: true
+            },
+        ],
+        "../pics/multiapp-schema-2.png"
+    ),
+
+
+
+    createProject(
         "Preproc Package",
         `
         Data download and preparation functionality in a reusable Python package.

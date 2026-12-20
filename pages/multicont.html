@@ -33,16 +33,21 @@
     <main>
         <h3>FluNet Deployment Ecosystem</h3>
 
-     
+
         <div class="top-text">
             <p>
                 A multi-component application designed to deliver live data
                 through multiple frontends while ensuring consistency across all displayed values.
-                Currently based on Docker compose and shared volume.
+                Local deployment options tested:
             </p>
 
-            <img src="../pics/multiapp-schema-1.png" alt="Three-container Docker application architecture"
-                class="architecture-img">
+            <ul>
+                <li>Docker Compose – shared volume.</li>
+                <li>Kubernetes – persistent shared storage (PVC).</li>
+            </ul>
+
+            <!-- <img src="../pics/multiapp-schema-1.png" alt="Three-container Docker application architecture"
+                class="architecture-img"> -->
         </div>
 
 
